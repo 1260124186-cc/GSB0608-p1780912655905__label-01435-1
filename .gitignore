@@ -1,0 +1,81 @@
+# 依赖目录
+node_modules/
+vendor/
+
+# 构建输出
+dist/
+build/
+out/
+
+# 导出文件
+exports/
+*.xlsx
+*.xls
+!samples/*.xlsx
+
+# 日志文件
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 操作系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE 和编辑器
+.idea/
+.vscode/
+*.swp
+*.swo
+*.swn
+*~
+*.sublime-workspace
+*.sublime-project
+
+# 环境配置
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# 临时文件
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Docker
+docker-compose.override.yml
+
+# 缓存
+.cache/
+.parcel-cache/
+.npm/
+.eslintcache
+
+# 测试覆盖率
+coverage/
+.nyc_output/
+
+# 本地配置
+local.config.js
+*.local.js
+*.local.json
+
+# 敏感文件
+*.pem
+*.key
+*.crt
+credentials.json
+secrets.json
